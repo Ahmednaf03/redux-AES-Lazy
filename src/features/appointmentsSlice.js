@@ -25,4 +25,7 @@ const appointmentsSlice = createSlice({
 
 // export the auto-generated action creators and the reducer
 export const { addAppointment, updateAppointmentStatus, deleteAppointment } = appointmentsSlice.actions;
+
+
+
 export default appointmentsSlice.reducer;
